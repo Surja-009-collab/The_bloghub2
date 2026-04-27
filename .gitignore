@@ -1,0 +1,6 @@
+/target/
+*.war
+/bin/
+/.settings/
+.classpath
+.project
